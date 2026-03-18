@@ -1,0 +1,56 @@
+name: mihrab_al_baqarah
+description: "تطبيق محراب البقرة - لمدارسة سورة البقرة"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.1
+  flutter_pdfview: ^1.3.2
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.5
+  audioplayers: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/el_baqra.pdf
+    - assets/part_1/
+    - assets/part_2/
+    - assets/part_3/
+    - assets/part_4/
+    - assets/part_5/
+    - assets/part_6/
+    - assets/part_7/
+    - assets/part_8/
+    - assets/part_9/
+    - assets/part_10/
+    - assets/part_11/
+    - assets/part_12/
+    - assets/part_13/
+    - assets/part_14/
+    - assets/part_15/
+    - assets/part_16/
+    - assets/part_17/
+    - assets/part_18/
+    - assets/part_19/
+    - assets/part_20/
+    - assets/part_21/
+    - assets/part_22/
+    - assets/part_23/
+    - assets/part_24/
+    - assets/part_25/
+    - assets/part_26/
